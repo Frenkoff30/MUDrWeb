@@ -1,0 +1,7 @@
+# UI/UX skill data – není součástí webu
+weboskills/
+
+# OS / editor smetí
+.DS_Store
+Thumbs.db
+desktop.ini
